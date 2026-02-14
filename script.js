@@ -585,12 +585,11 @@ planet.position.set(0, 0, 0);
 scene.add(planet);
 
 
-//Ganti Deskripsi Planet
 const ringTexts = [
-  'DISHA PUTRI ADELIA ...',
+  'DISHA PUTRI ADELIA',
   "DISHAAA",
   "dishaptriadl",
-  "HAHAHAHA",
+  "minionnn",
   ...(window.dataCCD && window.dataCCD.data.ringTexts ? window.dataCCD.data.ringTexts : [])
 ];
 
@@ -1067,7 +1066,7 @@ function createHintText() {
   canvas.width = canvas.height = canvasSize;
   const context = canvas.getContext('2d');
   const fontSize = 50;
-  const text = 'Happy Girlfriend Day!';
+  const text = 'DISHA PUTRI ADELIA';
   context.font = `bold ${fontSize}px Arial, sans-serif`;
   context.textAlign = 'center';
   context.textBaseline = 'middle';
